@@ -1,0 +1,26 @@
+1. Dataset Overview:
+The Boston House Prices dataset contains 506 records and 14 numerical features.
+The target variable is MEDV (Median value of owner-occupied homes).
+
+2. Missing Values:
+No missing values were found in the dataset, indicating good data quality.
+
+3. Distribution Analysis:
+Several variables such as CRIM, TAX, and LSTAT showed skewed distributions.
+Boxplots revealed the presence of extreme values in multiple features.
+
+4. Outlier Detection:
+Outliers were detected using the IQR (Interquartile Range) method.
+An outlier_flag column was created to identify rows containing outliers.
+
+5. Outlier Handling:
+Outliers were capped using IQR-based lower and upper bounds instead of being removed.
+This approach preserves important data while reducing the impact of extreme values.
+
+6. Correlation Analysis:
+RM showed a strong positive correlation with MEDV (0.69).
+LSTAT showed a strong negative correlation with MEDV (-0.79), making it the most influential feature.
+Other negatively correlated features include INDUS, TAX, and CRIM.
+
+7. Conclusion:
+The dataset is clean, well-structured, and ready for further modeling or analysis.
